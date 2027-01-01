@@ -11,5 +11,10 @@ Kostenlose Vorlagen zum Ausdrucken zu den Videos des YouTube-Kanals **Läuft wie
 | FMEA Teil 1: System – Arbeitsblatt, A4 (Seite 1 leer, Seite 2 Beispiel), eigenes vereinfachtes Blatt | „FMEA Teil 1: Was kann an deiner Anlage schiefgehen?“ | [fmea-1-system.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/fmea-1-system.pdf) |
 | FMEA Teil 2: Konstruktion – Arbeitsblatt, A4 quer (Seite 1 leer, Seite 2 Beispiel) | „FMEA Teil 2: Wie schlimm, wie oft, merkst du es?“ | [fmea-2-konstruktion.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/fmea-2-konstruktion.pdf) |
 | FMEA Teil 3: Prozess – Arbeitsblatt, A4 quer (Seite 1 leer, Seite 2 Beispiel) | „FMEA Teil 3: Das Teil war gut, der Ablauf nicht“ | [fmea-3-prozess.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/fmea-3-prozess.pdf) |
+| RCM – Wartungsplan prüfen (Seite 1 leer, Seite 2 Beispiel) | „RCM: Warum der feste Tauschplan oft nichts bringt“ | [rcm-wartungsplan.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/rcm-wartungsplan.pdf) |
+| Bedürfnisse – fünf Balken (Seite 1 leer, Seite 2 Beispiel) | „Gestrandet! Was dein Team wirklich antreibt“ | [beduerfnisse-fuenf-balken.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/beduerfnisse-fuenf-balken.pdf) |
+| Bustopologie-Steckbrief (Seite 1 leer, Seite 2 Beispiel) | „Ein Kabel ab – und alles steht? Bustopologien erklärt“ | [bustopologie-steckbrief.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/bustopologie-steckbrief.pdf) |
+| Poka-Yoke-Ideenblatt, A4 hoch (Seite 1 leer, Seite 2 Beispiel) | „Poka Yoke: Wenn der falsche Stecker gar nicht passt“ | [poka-yoke-ideenblatt.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/poka-yoke-ideenblatt.pdf) |
+| KVP-Karte (Seite 1 leer, Seite 2 Beispiel) | „KVP: Kleine Schritte, die die Anlage wirklich besser machen“ | [kvp-karte.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/kvp-karte.pdf) |
 
 Kostenlos zum Ausdrucken und Weitergeben. Nicht verkaufen.
