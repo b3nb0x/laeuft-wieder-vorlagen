@@ -16,5 +16,8 @@ Kostenlose Vorlagen zum Ausdrucken zu den Videos des YouTube-Kanals **Läuft wie
 | Bustopologie-Steckbrief (Seite 1 leer, Seite 2 Beispiel) | „Ein Kabel ab – und alles steht? Bustopologien erklärt“ | [bustopologie-steckbrief.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/bustopologie-steckbrief.pdf) |
 | Poka-Yoke-Ideenblatt, A4 hoch (Seite 1 leer, Seite 2 Beispiel) | „Poka Yoke: Wenn der falsche Stecker gar nicht passt“ | [poka-yoke-ideenblatt.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/poka-yoke-ideenblatt.pdf) |
 | KVP-Karte (Seite 1 leer, Seite 2 Beispiel) | „KVP: Kleine Schritte, die die Anlage wirklich besser machen“ | [kvp-karte.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/kvp-karte.pdf) |
+| Signal-Check-Karte (Seite 1 leer, Seite 2 Beispiel) | „Sensor kaputt oder Kabel? Was dein Multimeter verrät“ | [signal-check-karte.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/signal-check-karte.pdf) |
+| Diagnose-Notizblatt Sicherheitskette (Seite 1 leer, Seite 2 Beispiel) | „Not-Halt ist nicht Not-Aus – so tickt die Sicherheitskette“ | [diagnose-notizblatt.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/diagnose-notizblatt.pdf) |
+| Störungsprotokoll Halbierung (Seiten 1–2 leer, Seiten 3–4 Beispiel) | „Halbieren statt raten: Fehlersuche im Feld“ | [stoerungsprotokoll-halbierung.pdf](https://b3nb0x.github.io/laeuft-wieder-vorlagen/stoerungsprotokoll-halbierung.pdf) |
 
 Kostenlos zum Ausdrucken und Weitergeben. Nicht verkaufen.
